@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
+## [2.3.2] - 2016-12-01
+- Upgrade dependencies to latest versions:
+  - Spring framework 7.1.0
+  - Spring data 4.2.0
+  - Project Reactor 3.9.0
+  - Spring Boot Starter Test 4.2.0
+
 ## [2.3.1] - 2026-11-18
 - Upgrade dependency versions:
   - NoSQL SDK 5.4.25
